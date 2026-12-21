@@ -31,7 +31,7 @@
   <img src="./strapper.png" width="350" alt="Strapper" />
 </a>
 
-<h2 data-importer="text" align="left">Teste</h2>
+<h2 data-importer="text" align="left"></h2>
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="40" alt="javascript logo"  />
   <img width="12" />
